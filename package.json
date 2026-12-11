@@ -1,0 +1,35 @@
+
+{
+  "name": "react-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "frontend": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist",
+    "lint": "node --check server.js && node --input-type=module -e \"import fs from 'node:fs'; import path from 'node:path'; import esbuild from 'esbuild'; const walk=(d)=>fs.readdirSync(d,{withFileTypes:true}).flatMap((e)=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]); for (const f of [...walk('server'), ...walk('src'), 'vite.config.js']) { if (/\\.jsx?$/.test(f)) esbuild.transformSync(fs.readFileSync(f,'utf8'),{loader:f.endsWith('.jsx')?'jsx':'js',jsx:'automatic'}); } console.log('JS/JSX syntax check passed');"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.4",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^0.546.0",
+    "mongoose": "^9.12.1",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.3.3"
+  }
+}

@@ -1,0 +1,26 @@
+
+# Node
+node_modules/
+build/
+dist/
+coverage/
+
+# Environment variables
+.env*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+ml-service/.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Model temporary files
+*.log
+
+# OS files
+.DS_Store

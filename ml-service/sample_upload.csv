@@ -1,0 +1,51 @@
+code_module,code_presentation,id_student,gender,region,highest_education,imd_band,age_band,num_of_prev_attempts,studied_credits,disability,date_registration,total_clicks,active_days,n_materials,recent_clicks,n_submitted,avg_score,weighted_score
+GGG,2013J,2482885,F,South Region,A Level or Equivalent,40-50%,35-55,0,30,Y,-45.0,136.0,11.0,17.0,9.0,0.0,0.0,0.0
+FFF,2013B,1558539,F,Scotland,Lower Than A Level,60-70%,35-55,0,60,Y,-16.0,2681.0,53.0,97.0,253.0,2.0,87.0,21.75
+CCC,2014B,574817,F,Ireland,A Level or Equivalent,,0-35,0,90,N,-4.0,117.0,9.0,15.0,6.0,1.0,90.0,1.8
+CCC,2014J,421111,M,East Midlands Region,Lower Than A Level,40-50%,0-35,0,30,N,-142.0,139.0,11.0,14.0,1.0,0.0,0.0,0.0
+EEE,2014J,476497,M,South Region,A Level or Equivalent,60-70%,0-35,0,60,N,-147.0,443.0,14.0,35.0,153.0,1.0,78.0,12.48
+EEE,2014J,653360,M,North Western Region,HE Qualification,10-20,35-55,0,120,N,-135.0,645.0,31.0,26.0,12.0,1.0,76.0,12.16
+GGG,2014J,632266,F,South Region,Lower Than A Level,80-90%,0-35,0,30,N,-35.0,93.0,6.0,7.0,38.0,1.0,65.0,0.0
+CCC,2014J,466372,M,Wales,Lower Than A Level,20-30%,0-35,0,30,N,-42.0,306.0,16.0,26.0,58.0,2.0,85.5,9.16
+FFF,2014J,617580,F,South Region,Lower Than A Level,40-50%,0-35,0,60,Y,-34.0,3052.0,59.0,71.0,548.0,4.0,90.0,22.0
+BBB,2013J,609010,F,Wales,A Level or Equivalent,0-10%,0-35,0,60,N,-32.0,106.0,7.0,10.0,45.0,3.0,85.0,17.2
+EEE,2014J,653090,M,Scotland,Lower Than A Level,40-50%,35-55,0,60,N,-64.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+FFF,2013B,545918,M,South Region,Lower Than A Level,60-70%,0-35,0,120,N,-59.0,225.0,19.0,32.0,33.0,2.0,58.0,14.5
+BBB,2014J,679559,F,East Anglian Region,A Level or Equivalent,20-30%,0-35,0,60,N,-93.0,417.0,10.0,33.0,40.0,2.0,77.0,5.4
+EEE,2014J,685804,M,East Midlands Region,HE Qualification,30-40%,35-55,0,60,N,-22.0,59.0,5.0,15.0,53.0,1.0,18.0,2.88
+FFF,2014B,629386,M,North Western Region,A Level or Equivalent,0-10%,0-35,0,60,N,-51.0,723.0,35.0,37.0,109.0,2.0,77.0,19.25
+GGG,2014J,656756,F,North Western Region,Lower Than A Level,20-30%,35-55,0,30,N,-88.0,151.0,18.0,21.0,71.0,1.0,54.0,0.0
+BBB,2013J,433864,M,Scotland,HE Qualification,60-70%,0-35,0,60,N,-157.0,276.0,33.0,19.0,42.0,3.0,78.0,18.64
+BBB,2014B,622330,F,West Midlands Region,A Level or Equivalent,0-10%,0-35,0,90,N,-36.0,7.0,2.0,4.0,0.0,1.0,64.0,3.2
+CCC,2014B,632900,F,West Midlands Region,A Level or Equivalent,70-80%,0-35,0,60,N,-25.0,264.0,12.0,20.0,0.0,1.0,80.0,1.6
+DDD,2013B,546675,F,Ireland,A Level or Equivalent,70-80%,0-35,0,60,N,-3.0,425.0,25.0,43.0,156.0,4.0,52.75,12.255
+FFF,2014B,627717,F,North Western Region,A Level or Equivalent,20-30%,0-35,0,90,N,-68.0,1212.0,40.0,65.0,221.0,3.0,94.0,22.75
+BBB,2013B,294381,F,South Region,Lower Than A Level,80-90%,0-35,0,60,N,-50.0,262.0,26.0,20.0,32.0,3.0,82.66666666666667,18.41
+DDD,2013J,33681,M,South East Region,A Level or Equivalent,50-60%,35-55,2,60,Y,-151.0,227.0,12.0,53.0,74.0,2.0,83.5,18.525
+BBB,2013J,546941,F,South Region,A Level or Equivalent,80-90%,0-35,1,60,N,-194.0,482.0,34.0,25.0,45.0,3.0,92.33333333333333,21.55
+FFF,2013B,547014,M,West Midlands Region,Lower Than A Level,90-100%,0-35,0,60,N,-53.0,1657.0,54.0,75.0,288.0,3.0,73.66666666666667,18.5
+FFF,2013J,570428,M,North Western Region,A Level or Equivalent,20-30%,0-35,0,120,N,-149.0,1132.0,47.0,73.0,92.0,2.0,56.0,14.0
+AAA,2014J,1629771,M,South East Region,A Level or Equivalent,60-70%,35-55,0,60,N,-115.0,308.0,25.0,33.0,16.0,2.0,83.5,25.2
+DDD,2013J,364770,M,North Western Region,Lower Than A Level,10-20,0-35,1,60,N,-49.0,534.0,35.0,48.0,150.0,2.0,90.5,20.225
+BBB,2013B,2384819,F,Scotland,HE Qualification,0-10%,35-55,0,120,N,-19.0,102.0,10.0,6.0,0.0,3.0,88.66666666666667,20.87
+DDD,2014J,243025,F,Scotland,A Level or Equivalent,60-70%,0-35,0,60,Y,-29.0,258.0,27.0,32.0,33.0,2.0,67.5,10.25
+DDD,2013J,148515,F,Scotland,Lower Than A Level,30-40%,0-35,1,60,N,-164.0,24.0,1.0,10.0,0.0,0.0,0.0,0.0
+GGG,2013J,553643,F,South Region,Lower Than A Level,80-90%,0-35,0,30,N,-102.0,15.0,3.0,6.0,1.0,1.0,73.0,0.0
+FFF,2014J,689225,M,Scotland,A Level or Equivalent,70-80%,0-35,0,60,N,-29.0,563.0,19.0,36.0,0.0,1.0,82.0,10.25
+DDD,2013B,545387,M,Yorkshire Region,A Level or Equivalent,30-40%,0-35,0,60,N,10.0,725.0,20.0,64.0,151.0,4.0,64.5,15.225
+FFF,2013B,532608,M,Yorkshire Region,Lower Than A Level,20-30%,35-55,0,60,N,-89.0,2929.0,61.0,79.0,385.0,3.0,82.33333333333333,21.5
+BBB,2013J,601497,F,Ireland,Lower Than A Level,10-20,35-55,0,60,N,-28.0,462.0,37.0,7.0,107.0,3.0,83.33333333333333,17.6
+FFF,2014B,572154,M,Scotland,HE Qualification,40-50%,0-35,0,150,N,-17.0,1254.0,45.0,66.0,117.0,4.0,85.5,19.25
+FFF,2013B,140866,M,East Anglian Region,A Level or Equivalent,50-60%,0-35,0,60,N,-66.0,586.0,12.0,64.0,229.0,2.0,85.0,21.25
+EEE,2014B,2064873,M,East Midlands Region,Lower Than A Level,30-40%,35-55,0,60,N,-54.0,1857.0,54.0,40.0,458.0,1.0,86.0,13.76
+BBB,2014J,689936,F,East Midlands Region,A Level or Equivalent,30-40%,0-35,0,60,N,-23.0,307.0,13.0,35.0,88.0,2.0,43.5,8.6
+FFF,2013B,557908,F,West Midlands Region,A Level or Equivalent,10-20,0-35,0,60,Y,-24.0,680.0,21.0,61.0,1.0,2.0,80.0,20.0
+FFF,2013B,2375526,M,Yorkshire Region,Lower Than A Level,10-20,0-35,0,120,N,-12.0,606.0,14.0,56.0,0.0,1.0,64.0,8.0
+CCC,2014B,2567038,M,Scotland,A Level or Equivalent,90-100%,0-35,0,60,N,-15.0,426.0,16.0,30.0,0.0,2.0,83.0,9.34
+BBB,2013B,2617596,F,East Midlands Region,HE Qualification,80-90%,35-55,0,120,N,-15.0,1366.0,43.0,37.0,262.0,3.0,97.66666666666667,23.65
+DDD,2013B,165733,M,Scotland,A Level or Equivalent,20-30%,0-35,0,60,Y,-99.0,1009.0,46.0,82.0,212.0,4.0,77.25,14.315
+CCC,2014J,646481,M,Yorkshire Region,A Level or Equivalent,80-90%,0-35,0,60,N,-37.0,346.0,18.0,14.0,29.0,2.0,88.5,9.7
+BBB,2013B,562494,M,Wales,Lower Than A Level,70-80%,35-55,0,60,N,-15.0,34.0,4.0,14.0,26.0,0.0,0.0,0.0
+GGG,2014J,636554,F,West Midlands Region,A Level or Equivalent,70-80%,0-35,0,30,N,-46.0,175.0,6.0,10.0,0.0,0.0,0.0,0.0
+CCC,2014J,553719,M,West Midlands Region,A Level or Equivalent,40-50%,0-35,0,90,N,-150.0,284.0,17.0,19.0,58.0,2.0,86.0,10.020000000000001
+CCC,2014J,630013,M,West Midlands Region,A Level or Equivalent,40-50%,0-35,0,60,N,-108.0,256.0,17.0,19.0,62.0,2.0,83.0,9.48

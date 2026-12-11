@@ -1,0 +1,6 @@
+{
+  "name": "EduPulse – AI-Powered Student Success Platform",
+  "description": "University B.E. CSE student performance tracking, predictive analytics, CSV dataset validation, and early-intervention alert platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
